@@ -1,0 +1,15 @@
+0:0:0:0:0:0:0:1 - - [08/Jun/2025:19:09:44 +0400] "GET / HTTP/1.1" 302 - http-bio-8083-exec-1 99
+0:0:0:0:0:0:0:1 - - [08/Jun/2025:19:09:44 +0400] "GET /home.jsp HTTP/1.1" 200 476 http-bio-8083-exec-3 87
+0:0:0:0:0:0:0:1 - - [08/Jun/2025:19:09:44 +0400] "GET /favicon.ico HTTP/1.1" 404 973 http-bio-8083-exec-4 2
+0:0:0:0:0:0:0:1 - - [08/Jun/2025:19:16:20 +0400] "GET / HTTP/1.1" 302 - http-bio-8083-exec-1 101
+0:0:0:0:0:0:0:1 - - [08/Jun/2025:19:16:20 +0400] "GET /home.jsp HTTP/1.1" 200 476 http-bio-8083-exec-3 8
+0:0:0:0:0:0:0:1 - - [08/Jun/2025:19:16:20 +0400] "GET /favicon.ico HTTP/1.1" 404 973 http-bio-8083-exec-4 3
+0:0:0:0:0:0:0:1 - - [08/Jun/2025:19:16:27 +0400] "POST /LoginServlet HTTP/1.1" 200 430 http-bio-8083-exec-6 614
+0:0:0:0:0:0:0:1 - - [08/Jun/2025:19:17:21 +0400] "GET / HTTP/1.1" 302 - http-bio-8083-exec-1 69
+0:0:0:0:0:0:0:1 - - [08/Jun/2025:19:17:21 +0400] "GET /home.jsp HTTP/1.1" 200 476 http-bio-8083-exec-3 9
+0:0:0:0:0:0:0:1 - - [08/Jun/2025:19:17:22 +0400] "GET /favicon.ico HTTP/1.1" 404 973 http-bio-8083-exec-4 3
+0:0:0:0:0:0:0:1 - - [08/Jun/2025:19:17:58 +0400] "POST /LoginServlet HTTP/1.1" 200 492 http-bio-8083-exec-6 560
+0:0:0:0:0:0:0:1 - - [08/Jun/2025:19:19:14 +0400] "POST /LoginServlet HTTP/1.1" 200 167 http-bio-8083-exec-9 98
+0:0:0:0:0:0:0:1 - - [08/Jun/2025:19:20:00 +0400] "GET /create-account.jsp HTTP/1.1" 200 435 http-bio-8083-exec-3 51
+0:0:0:0:0:0:0:1 - - [08/Jun/2025:19:20:35 +0400] "POST /CreateAccountServlet HTTP/1.1" 200 126 http-bio-8083-exec-5 120
+0:0:0:0:0:0:0:1 - - [08/Jun/2025:19:21:29 +0400] "POST /CreateAccountServlet HTTP/1.1" 200 492 http-bio-8083-exec-7 95
